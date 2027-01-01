@@ -1,3 +1,6 @@
+Oui, voici le code complet. Remplace tout le contenu de ton fichier par celui-ci :
+
+```html
 <!DOCTYPE html>
 <html lang="fr">
 
@@ -275,6 +278,7 @@
   <a href="#utiles">Utiles</a>
   <a href="#fidget">Fidget</a>
   <a href="#fun">Fun</a>
+  <a href="#accessoires">Accessoires</a>
   <a href="#panier">Panier</a>
 </nav>
 
@@ -405,7 +409,7 @@
         <h2 class="category-title" id="fidget">Fidget</h2>
         <div class="grid">
           <div class="card">
-            <img src="main-articulé.jpg" alt="Main articulée">
+            <img src="main-articulé.jpg" alt="Main articulée">
             <div class="card-content">
               <div>
                 <h3>Main articulée</h3>
@@ -489,6 +493,22 @@
             </div>
           </div>
         </div>
+
+        <h2 class="category-title" id="accessoires">Accessoires</h2>
+        <div class="grid">
+          <!-- Modèle d'article : copie-le en dehors de ce commentaire et remplis-le
+          <div class="card">
+            <img src="mon-image.webp" alt="Nom de l'article">
+            <div class="card-content">
+              <div>
+                <h3>Nom de l'article</h3>
+                <p>5€</p>
+              </div>
+              <button class="button primary" onclick="addToCart('Nom de l article',5)">Ajouter</button>
+            </div>
+          </div>
+          -->
+        </div>
       </div>
 
       <aside class="cart-panel">
@@ -505,7 +525,7 @@
   <div id="step-content-2" class="step-content">
     <div class="payment-box">
       <h3>Paiement</h3>
-      <p>Étape 2/3 : payez sur PayPal puis confirmez votre paiement.</p>
+      <p>Étape 2/3 : payez sur PayPal puis confirmez votre paiement.</p>
       <div class="step-actions">
         <button class="button info" onclick="goPay()">Payer avec PayPal</button>
         <button id="confirm-pay-btn" class="button warning" onclick="confirmPaid()">J’ai payé</button>
@@ -525,7 +545,7 @@
   <div id="step-content-3" class="step-content">
     <div class="payment-box">
       <h3>Envoi de la commande</h3>
-      <p>Étape 3/3 : remplissez vos coordonnées pour finaliser la livraison.</p>
+      <p>Étape 3/3 : remplissez vos coordonnées pour finaliser la livraison.</p>
       <input id="name" placeholder="Nom" />
       <input id="email" placeholder="Email" />
       <textarea id="address" placeholder="Adresse"></textarea>
@@ -717,3 +737,4 @@ updateMiniCart();
 
 </body>
 </html>
+```
